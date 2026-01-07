@@ -112,12 +112,10 @@
                             <p class="text-gray-600">{{ $log->catatan }}</p>
                         </div>
                         @if($log->foto)
-                        @if($log->foto)
                         <img src="{{ asset('storage/' . $log->foto) }}" 
                              alt="Foto" 
                              class="w-20 h-20 object-cover rounded-lg ml-4 cursor-pointer hover:opacity-80 transition" 
                              onclick="showImageModal('{{ asset('storage/' . $log->foto) }}')">
-                        @endif
                         @endif
                     </div>
                 </div>

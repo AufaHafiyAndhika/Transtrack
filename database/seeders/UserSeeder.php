@@ -15,8 +15,8 @@ class UserSeeder extends Seeder
     {
         // Create Admin 1
         $admin1 = User::create([
-            'name' => 'Administrator',
-            'email' => 'admin@transtrack.com',
+            'name' => 'desinta',
+            'email' => 'desinta@transtrack.com',
             'password' => Hash::make('password'),
             'phone' => '081234567890',
             'is_active' => true,
@@ -25,8 +25,8 @@ class UserSeeder extends Seeder
 
         // Create Admin 2
         $admin2 = User::create([
-            'name' => 'Admin Dua',
-            'email' => 'admin2@transtrack.com',
+            'name' => 'sabina',
+            'email' => 'sabina@transtrack.com',
             'password' => Hash::make('password'),
             'phone' => '081234567800',
             'is_active' => true,
